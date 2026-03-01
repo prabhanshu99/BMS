@@ -4,7 +4,10 @@
   "description": "",
   "main": "index.js",
   "exports": {
-    "./client": "./src/index.ts"
+    "./client": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
   },
   "devDependencies": {
     "@repo/typescript-config": "workspace:*",
